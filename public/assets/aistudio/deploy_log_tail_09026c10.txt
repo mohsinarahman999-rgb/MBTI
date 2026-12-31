@@ -1,0 +1,108 @@
+=== /www/server/mbti-backend/deploy.log ===
+d/app/schemas/common.py  
+  inflating: /www/server/mbti-backend/deploy-tmp/extract/backend/app/schemas/personality.py  
+  inflating: /www/server/mbti-backend/deploy-tmp/extract/backend/app/schemas/question.py  
+  inflating: /www/server/mbti-backend/deploy-tmp/extract/backend/app/schemas/test.py  
+  inflating: /www/server/mbti-backend/deploy-tmp/extract/backend/app/schemas/user.py  
+  inflating: /www/server/mbti-backend/deploy-tmp/extract/backend/app/schemas/__init__.py  
+  inflating: /www/server/mbti-backend/deploy-tmp/extract/backend/app/services/auth_service.py  
+  inflating: /www/server/mbti-backend/deploy-tmp/extract/backend/app/services/compare_service.py  
+  inflating: /www/server/mbti-backend/deploy-tmp/extract/backend/app/services/email_service.py  
+  inflating: /www/server/mbti-backend/deploy-tmp/extract/backend/app/services/mbti_service.py  
+  inflating: /www/server/mbti-backend/deploy-tmp/extract/backend/app/services/quote_service.py  
+  inflating: /www/server/mbti-backend/deploy-tmp/extract/backend/app/services/share_service.py  
+  inflating: /www/server/mbti-backend/deploy-tmp/extract/backend/app/services/__init__.py  
+  inflating: /www/server/mbti-backend/deploy-tmp/extract/backend/app/utils/question_i18n.py  
+  inflating: /www/server/mbti-backend/deploy-tmp/extract/backend/app/utils/zodiac.py  
+  inflating: /www/server/mbti-backend/deploy-tmp/extract/backend/app/utils/__init__.py  
+  inflating: /www/server/mbti-backend/deploy-tmp/extract/backend/app/api/admin/auth.py  
+  inflating: /www/server/mbti-backend/deploy-tmp/extract/backend/app/api/admin/dashboard.py  
+  inflating: /www/server/mbti-backend/deploy-tmp/extract/backend/app/api/admin/questions.py  
+  inflating: /www/server/mbti-backend/deploy-tmp/extract/backend/app/api/admin/test_sessions.py  
+  inflating: /www/server/mbti-backend/deploy-tmp/extract/backend/app/api/admin/types.py  
+  inflating: /www/server/mbti-backend/deploy-tmp/extract/backend/app/api/admin/users.py  
+  inflating: /www/server/mbti-backend/deploy-tmp/extract/backend/app/api/admin/__init__.py  
+  inflating: /www/server/mbti-backend/deploy-tmp/extract/backend/app/api/v1/auth.py  
+  inflating: /www/server/mbti-backend/deploy-tmp/extract/backend/app/api/v1/compare.py  
+  inflating: /www/server/mbti-backend/deploy-tmp/extract/backend/app/api/v1/questions.py  
+  inflating: /www/server/mbti-backend/deploy-tmp/extract/backend/app/api/v1/share.py  
+  inflating: /www/server/mbti-backend/deploy-tmp/extract/backend/app/api/v1/stats.py  
+  inflating: /www/server/mbti-backend/deploy-tmp/extract/backend/app/api/v1/tests.py  
+  inflating: /www/server/mbti-backend/deploy-tmp/extract/backend/app/api/v1/users.py  
+  inflating: /www/server/mbti-backend/deploy-tmp/extract/backend/app/api/v1/__init__.py  
+  inflating: /www/server/mbti-backend/deploy-tmp/extract/backend/scripts/data/questions_en.json  
+  inflating: /www/server/mbti-backend/deploy-tmp/extract/backend/scripts/data/questions_zh.json  
+=== alembic upgrade head ===
+INFO  [alembic.runtime.migration] Context impl MySQLImpl.
+INFO  [alembic.runtime.migration] Will assume non-transactional DDL.
+=== alembic current ===
+INFO  [alembic.runtime.migration] Context impl MySQLImpl.
+INFO  [alembic.runtime.migration] Will assume non-transactional DDL.
+008 (head)
+⚠️ 管理员账号 'admin' 已存在，跳过创建。
+   如需重置密码，请先手动删除 admins 表中的记录。
+⚠️ 数据库中已有 16 种人格类型，跳过导入。
+
+==================================================
+  成功导入 277 道 MBTI 题目（中英双语，3 个难度等级）
+==================================================
+  初级 (level=1): 40 题 → EI:10 | SN:10 | TF:10 | JP:10
+  中级 (level=2): 93 题 → EI:23 | SN:23 | TF:23 | JP:24
+  高级 (level=3): 144 题 → EI:36 | SN:36 | TF:36 | JP:36
+==================================================
+
+{'status': True, 'msg': '启动指令已执行，请注意查看日志'}
+nginx: the configuration file /www/server/nginx/conf/nginx.conf syntax is ok
+nginx: configuration file /www/server/nginx/conf/nginx.conf test is successful
+Reload service nginx...  done
+=== deploy done Fri Jun 26 03:22:16 PM CST 2026 ===
+
+=== /var/log/mbti-backend.log ===
+ 2190, in _execute_internal
+    result: Result[Any] = compile_state_cls.orm_execute_statement(
+  File "/www/server/mbti-backend/venv/lib/python3.10/site-packages/sqlalchemy/orm/context.py", line 293, in orm_execute_statement
+    result = conn.execute(
+  File "/www/server/mbti-backend/venv/lib/python3.10/site-packages/sqlalchemy/engine/base.py", line 1416, in execute
+    return meth(
+  File "/www/server/mbti-backend/venv/lib/python3.10/site-packages/sqlalchemy/sql/elements.py", line 516, in _execute_on_connection
+    return connection._execute_clauseelement(
+  File "/www/server/mbti-backend/venv/lib/python3.10/site-packages/sqlalchemy/engine/base.py", line 1639, in _execute_clauseelement
+    ret = self._execute_context(
+  File "/www/server/mbti-backend/venv/lib/python3.10/site-packages/sqlalchemy/engine/base.py", line 1848, in _execute_context
+    return self._exec_single_context(
+  File "/www/server/mbti-backend/venv/lib/python3.10/site-packages/sqlalchemy/engine/base.py", line 1988, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "/www/server/mbti-backend/venv/lib/python3.10/site-packages/sqlalchemy/engine/base.py", line 2343, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "/www/server/mbti-backend/venv/lib/python3.10/site-packages/sqlalchemy/engine/base.py", line 1969, in _exec_single_context
+    self.dialect.do_execute(
+  File "/www/server/mbti-backend/venv/lib/python3.10/site-packages/sqlalchemy/engine/default.py", line 922, in do_execute
+    cursor.execute(statement, parameters)
+  File "/www/server/mbti-backend/venv/lib/python3.10/site-packages/pymysql/cursors.py", line 153, in execute
+    result = self._query(query)
+  File "/www/server/mbti-backend/venv/lib/python3.10/site-packages/pymysql/cursors.py", line 322, in _query
+    conn.query(q)
+  File "/www/server/mbti-backend/venv/lib/python3.10/site-packages/pymysql/connections.py", line 558, in query
+    self._affected_rows = self._read_query_result(unbuffered=unbuffered)
+  File "/www/server/mbti-backend/venv/lib/python3.10/site-packages/pymysql/connections.py", line 822, in _read_query_result
+    result.read()
+  File "/www/server/mbti-backend/venv/lib/python3.10/site-packages/pymysql/connections.py", line 1200, in read
+    first_packet = self.connection._read_packet()
+  File "/www/server/mbti-backend/venv/lib/python3.10/site-packages/pymysql/connections.py", line 772, in _read_packet
+    packet.raise_for_error()
+  File "/www/server/mbti-backend/venv/lib/python3.10/site-packages/pymysql/protocol.py", line 221, in raise_for_error
+    err.raise_mysql_exception(self._data)
+  File "/www/server/mbti-backend/venv/lib/python3.10/site-packages/pymysql/err.py", line 143, in raise_mysql_exception
+    raise errorclass(errno, errval)
+sqlalchemy.exc.OperationalError: (pymysql.err.OperationalError) (1054, "Unknown column 'users.email' in 'field list'")
+[SQL: SELECT count(*) AS count_1 
+FROM (SELECT users.id AS users_id, users.phone AS users_phone, users.email AS users_email, users.email_verified AS users_email_verified, users.email_verify_token AS users_email_verify_token, users.email_verify_expires AS users_email_verify_expires, users.password_reset_token AS users_password_reset_token, users.password_reset_expires AS users_password_reset_expires, users.nickname AS users_nickname, users.real_name AS users_real_name, users.birth_date AS users_birth_date, users.birth_time AS users_birth_time, users.avatar AS users_avatar, users.password_hash AS users_password_hash, users.created_at AS users_created_at, users.updated_at AS users_updated_at 
+FROM users ORDER BY users.created_at DESC) AS anon_1]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+INFO:     103.13.192.193:0 - "GET /api/admin/candidates?page=1&page_size=5 HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [152080]
+[STOP] Application shutdown
+

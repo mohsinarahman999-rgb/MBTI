@@ -1,0 +1,83 @@
+# ============================================================
+# MBTI 性格测试 — Git 忽略规则
+# ============================================================
+
+# ----- 前端 -----
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.local
+frontend/.env.*.local
+
+# ----- 后端 -----
+backend/venv/
+backend/.env
+backend/__pycache__/
+backend/**/__pycache__/
+backend/**/*.pyc
+backend/data.db
+backend/.mypy_cache/
+backend/.pytest_cache/
+
+# ----- Docker -----
+docker/mysql/data/
+docker/redis/data/
+
+# ----- IDE -----
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ----- OS -----
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ----- Logs -----
+*.log
+logs/
+
+# ----- 测试报告 -----
+coverage/
+htmlcov/
+.pytest_cache/
+
+# --- Gongsi remote sanitize (auto) ---
+.cursor/
+**/.env
+**/.env.*
+!**/.env.example
+!**/.env.*.example
+!**/.env.production.example
+# Docker Compose 部署 env（服务器 git pull + compose 使用）
+!**/deploy/gotit-prod/.env
+!**/deploy/gotit-prod/.env.example
+!.env.production
+
+宝塔配置.txt
+**/宝塔配置.txt
+**/开发文档/宝塔配置.txt
+**/服务器配置.txt
+**/固定配置.txt
+**/本地调试.txt
+db_credentials.json
+**/db_credentials.json
+*.pem
+*.p8
+**/AuthKey_*.p8
+id_rsa
+id_rsa.*
+**/.ssh/
+**/credentials.json
+*.local.env
+**/deploy-baota.local.env
+**/panels.local.json
+**/updater-signing.local.env
+ops/secrets/*
+!ops/secrets/README.md
+!ops/secrets/manifest.csv
+.gotit/
+**/manager.local.json
+

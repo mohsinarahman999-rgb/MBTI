@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">MindLens</string>
+    <string name="nav_studio">Studio</string>
+    <string name="nav_types">Types</string>
+    <string name="nav_compare">Compare</string>
+    <string name="nav_audit">Audit</string>
+    <string name="cd_hero_banner">Abstract layered personality facets artwork</string>
+    <string name="cd_compare_banner">Two overlapping frosted glass lenses representing compatibility</string>
+    <string name="cd_language_toggle">Toggle English and Chinese language</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_delete_session">Delete saved session</string>
+    <string name="cd_copy_fix">Copy remediation command</string>
+    <string name="cd_toggle_check">Toggle audit item completion</string>
+</resources>

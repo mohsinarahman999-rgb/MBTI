@@ -1,0 +1,6 @@
+{
+  "name": "MindLens",
+  "description": "Bilingual MBTI personality assessment, 16-type atlas, compatibility comparison, and mbti-h5 deployment audit studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

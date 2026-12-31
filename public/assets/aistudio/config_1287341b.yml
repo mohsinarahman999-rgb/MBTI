@@ -1,0 +1,27 @@
+# ============================================================
+# MBTI 性格测试 — 项目统一配置
+# 此文件由 Docker Compose 与后端 .env 共同引用
+# ============================================================
+
+docker:
+  group: mbti                    # Docker Compose 组名
+  services:
+    mysql:
+      image: mysql:8.0
+      container_name: mbti-mysql
+      port: 3316
+      database: mbti
+      username: root
+      password: mbti_root_2024
+      charset: utf8mb4
+      # Python 连接 URL
+      url: "mysql+pymysql://root:mbti_root_2024@localhost:3316/mbti"
+
+    redis:
+      image: redis:7-alpine
+      container_name: mbti-redis
+      port: 6479
+      password: ""               # 开发环境无密码
+      db: 0
+      # Python 连接 URL
+      url: "redis://localhost:6479/0"
